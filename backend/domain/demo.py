@@ -8,6 +8,7 @@ FIXTURES=(
     ]),
     (cases,[
         {'code':'CASE-R08','dish':'金边盖盘','capacity':12,'lid_tag':'LID-R08'},
+        {'code':'CASE-R09','dish':'金边盖盘','capacity':12,'lid_tag':'LID-R09'},
         {'code':'CASE-R10','dish':'银边盖盘','capacity':10,'lid_tag':'LID-R10'},
         {'code':'CASE-C01','dish':'甜羹碗','capacity':8,'lid_tag':'LID-C01'},
         {'code':'CASE-C02','dish':'甜羹小碟','capacity':8,'lid_tag':'LID-C02'},

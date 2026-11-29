@@ -29,6 +29,11 @@
 .votes { display:grid; grid-template-columns:100px 1fr 52px; gap:5px; margin-block:12px; }
 .votes meter { width:100%; accent-color:var(--accent) }
 .ticket { border:1px solid var(--line); margin-bottom:8px; padding:8px; }
+.compare { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-block:10px; }
+.compare h4 { margin:0 0 4px; font-size:.85rem; color:var(--soft); }
+.compare .cutline { margin:0; }
+.compare .cutline strong { font-size:clamp(.8rem,1.6vw,1.25rem); }
+@media(max-width:680px) { .compare { grid-template-columns:1fr; } }
 .callout { border-left:3px solid var(--accent); padding:8px; background:var(--tint); margin:10px 0; }
 .welcome .title { background:var(--accent); color:var(--sheet); min-height:220px; padding:1.7rem; display:grid; align-content:center; }
 .welcome .kicker,.welcome .intro { color:var(--sheet); }

@@ -4,4 +4,7 @@ export const issueState={open:'待处理',assigned:'已归责',resolved:'已结�
 export const segments={outbound:'后场装箱',table:'宴台清点',collection:'撤席回收',balanced:'数量平衡'};
 export const category={label_conflict:'跨台撞码',count_loss:'清点差额'};
 export const fields={covered_ratio:'盖面遮挡比',blur_share:'模糊影像比',edge_overlap:'盘沿重叠比',handoff_gap:'交接间隔强度'};
+export const transferState={pending:'待双方认账',posted:'已入账',rejected:'整笔退回'};
+export const transferTiming={before_table:'席间点数前',after_table:'席间点数后 · 回收前'};
+export const frameStatus={draft:'待签草票',signed:'已签有效票',blocked:'旧票已阻断'};
 export const desk={placement:null,issue:null};

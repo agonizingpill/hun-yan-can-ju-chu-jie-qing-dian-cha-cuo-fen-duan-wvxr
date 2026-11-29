@@ -32,3 +32,8 @@ target/
 *.o
 *.obj
 .DS_Store
+
+# 本地无 Docker 开发用的 SQLite 库
+local/*.db
+local/*.sqlite
+local/*.sqlite3
